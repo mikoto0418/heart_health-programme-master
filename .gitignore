@@ -1,0 +1,33 @@
+.serena/
+.pytest_cache/
+
+# Python local artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+backend/.venv/
+
+# Runtime data and secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/instance/*.db
+
+# IDE and OS files
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+
+# Frontend local dependencies and build outputs
+node_modules/
+dist/
+coverage/
+
+# Test and cache outputs
+.eslintcache
+.coverage

@@ -1,0 +1,3 @@
+# backend/requirements.txt
+# 为兼容旧脚本，继续保留该文件。请优先使用仓库根目录的 requirements.txt。
+-r ../requirements.txt
